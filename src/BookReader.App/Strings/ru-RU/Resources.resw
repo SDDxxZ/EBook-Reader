@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="LibraryNavigation.Content" xml:space="preserve"><value>Библиотека</value></data>
+  <data name="SettingsNavigation.Content" xml:space="preserve"><value>Настройки</value></data>
+  <data name="LibraryTitle.Text" xml:space="preserve"><value>Моя библиотека</value></data>
+  <data name="LibraryDescription.Text" xml:space="preserve"><value>EPUB и FB2 — книги остаются на этом устройстве.</value></data>
+  <data name="AddBookButton.Content" xml:space="preserve"><value>Добавить книгу</value></data>
+  <data name="AddBookButtonText.Text" xml:space="preserve"><value>Добавить книгу</value></data>
+  <data name="LibrarySearch.PlaceholderText" xml:space="preserve"><value>Поиск по названию или автору</value></data>
+  <data name="SortTitle.Content" xml:space="preserve"><value>По названию</value></data>
+  <data name="SortAuthor.Content" xml:space="preserve"><value>По автору</value></data>
+  <data name="SortRecent.Content" xml:space="preserve"><value>Недавно добавленные</value></data>
+  <data name="SortProgress.Content" xml:space="preserve"><value>По прогрессу</value></data>
+  <data name="ReaderBackButton.Content" xml:space="preserve"><value>Библиотека</value></data>
+  <data name="FindInBook.PlaceholderText" xml:space="preserve"><value>Найти в книге</value></data>
+  <data name="FindButton.Content" xml:space="preserve"><value>Найти</value></data>
+  <data name="AddBookmarkButton.Content" xml:space="preserve"><value>Закладка</value></data>
+  <data name="DeleteBookmarkButton.Content" xml:space="preserve"><value>×</value></data>
+  <data name="PreviousPageButton.Content" xml:space="preserve"><value>‹</value></data>
+  <data name="PreviousPageButton.AutomationProperties.Name" xml:space="preserve"><value>Предыдущая страница</value></data>
+  <data name="NextPageButton.Content" xml:space="preserve"><value>›</value></data>
+  <data name="NextPageButton.AutomationProperties.Name" xml:space="preserve"><value>Следующая страница</value></data>
+  <data name="PageCounter.AutomationProperties.Name" xml:space="preserve"><value>Страница главы</value></data>
+  <data name="DeleteBookButton.Content" xml:space="preserve"><value>Удалить</value></data>
+  <data name="DeleteBookButtonText.Text" xml:space="preserve"><value>Удалить</value></data>
+  <data name="SettingsTitle.Text" xml:space="preserve"><value>Настройки чтения</value></data>
+  <data name="SettingsDescription.Text" xml:space="preserve"><value>Эти параметры сохраняются для следующих книг.</value></data>
+  <data name="LibrarySearch.AutomationProperties.Name" xml:space="preserve"><value>Поиск в библиотеке</value></data>
+  <data name="LibrarySort.AutomationProperties.Name" xml:space="preserve"><value>Сортировка книг</value></data>
+  <data name="ThemeLabel.Text" xml:space="preserve"><value>Цветовая тема</value></data>
+  <data name="ThemeSystem.Content" xml:space="preserve"><value>Системная</value></data>
+  <data name="ThemeLight.Content" xml:space="preserve"><value>Светлая</value></data>
+  <data name="ThemeDark.Content" xml:space="preserve"><value>Тёмная</value></data>
+  <data name="ThemeSepia.Content" xml:space="preserve"><value>Сепия</value></data>
+  <data name="FontLabel.Text" xml:space="preserve"><value>Шрифт текста</value></data>
+  <data name="FontCode.Content" xml:space="preserve"><value>Consolas (моноширинный)</value></data>
+  <data name="FontSizeLabel.Text" xml:space="preserve"><value>Размер шрифта (CSS px)</value></data>
+  <data name="LineHeightLabel.Text" xml:space="preserve"><value>Межстрочный интервал (коэффициент)</value></data>
+  <data name="MarginLabel.Text" xml:space="preserve"><value>Отступы слева и справа (CSS px)</value></data>
+  <data name="WidthLabel.Text" xml:space="preserve"><value>Ширина текста (CSS px)</value></data>
+  <data name="FontSizeValue.AutomationProperties.Name" xml:space="preserve"><value>Размер шрифта в CSS-пикселях</value></data>
+  <data name="LineHeightValue.AutomationProperties.Name" xml:space="preserve"><value>Межстрочный интервал</value></data>
+  <data name="MarginValue.AutomationProperties.Name" xml:space="preserve"><value>Отступы слева и справа в CSS-пикселях</value></data>
+  <data name="WidthValue.AutomationProperties.Name" xml:space="preserve"><value>Ширина текста в CSS-пикселях</value></data>
+  <data name="LayoutLabel.Text" xml:space="preserve"><value>Режим чтения</value></data>
+  <data name="LayoutScroll.Content" xml:space="preserve"><value>Сплошной текст главы</value></data>
+  <data name="LayoutPages.Content" xml:space="preserve"><value>Постранично</value></data>
+  <data name="JustifyTextSetting.Content" xml:space="preserve"><value>Выравнивать текст по ширине</value></data>
+  <data name="JustifyTextSetting.AutomationProperties.Name" xml:space="preserve"><value>Выравнивать текст по ширине</value></data>
+  <data name="TwoPageSpreadSetting.Content" xml:space="preserve"><value>Две страницы одновременно</value></data>
+  <data name="TwoPageSpreadSetting.AutomationProperties.Name" xml:space="preserve"><value>Две страницы одновременно</value></data>
+  <data name="PreviousChapter.AutomationProperties.Name" xml:space="preserve"><value>Предыдущая глава</value></data>
+  <data name="NextChapter.AutomationProperties.Name" xml:space="preserve"><value>Следующая глава</value></data>
+  <data name="TocPicker.AutomationProperties.Name" xml:space="preserve"><value>Содержание книги</value></data>
+  <data name="BookmarkPicker.AutomationProperties.Name" xml:space="preserve"><value>Закладки</value></data>
+  <data name="DeleteBookmarkButton.AutomationProperties.Name" xml:space="preserve"><value>Удалить выбранную закладку</value></data>
+  <data name="EmptyLibraryTitle.Text" xml:space="preserve"><value>Пока нет книг</value></data>
+  <data name="EmptyLibraryDescription.Text" xml:space="preserve"><value>Добавьте EPUB или FB2 либо перетащите файл сюда.</value></data>
+  <data name="NoSearchResults.Text" xml:space="preserve"><value>Книги не найдены</value></data>
+  <data name="FontGeorgia.Content" xml:space="preserve"><value>Georgia</value></data>
+  <data name="FontArial.Content" xml:space="preserve"><value>Arial</value></data>
+  <data name="DeleteBookButton.AutomationProperties.Name" xml:space="preserve"><value>Удалить книгу</value></data>
+  <data name="LanguageLabel.Text" xml:space="preserve"><value>Язык интерфейса</value></data>
+  <data name="LanguageRussian.Content" xml:space="preserve"><value>Русский</value></data>
+  <data name="LanguageEnglish.Content" xml:space="preserve"><value>Английский</value></data>
+</root>

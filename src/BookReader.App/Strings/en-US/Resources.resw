@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="LibraryNavigation.Content" xml:space="preserve"><value>Library</value></data>
+  <data name="SettingsNavigation.Content" xml:space="preserve"><value>Settings</value></data>
+  <data name="LibraryTitle.Text" xml:space="preserve"><value>My library</value></data>
+  <data name="LibraryDescription.Text" xml:space="preserve"><value>EPUB and FB2 books stay on this device.</value></data>
+  <data name="AddBookButton.Content" xml:space="preserve"><value>Add a book</value></data>
+  <data name="AddBookButtonText.Text" xml:space="preserve"><value>Add a book</value></data>
+  <data name="LibrarySearch.PlaceholderText" xml:space="preserve"><value>Search by title or author</value></data>
+  <data name="SortTitle.Content" xml:space="preserve"><value>By title</value></data>
+  <data name="SortAuthor.Content" xml:space="preserve"><value>By author</value></data>
+  <data name="SortRecent.Content" xml:space="preserve"><value>Recently added</value></data>
+  <data name="SortProgress.Content" xml:space="preserve"><value>By progress</value></data>
+  <data name="ReaderBackButton.Content" xml:space="preserve"><value>Library</value></data>
+  <data name="FindInBook.PlaceholderText" xml:space="preserve"><value>Find in book</value></data>
+  <data name="FindButton.Content" xml:space="preserve"><value>Find</value></data>
+  <data name="AddBookmarkButton.Content" xml:space="preserve"><value>Bookmark</value></data>
+  <data name="DeleteBookmarkButton.Content" xml:space="preserve"><value>×</value></data>
+  <data name="PreviousPageButton.Content" xml:space="preserve"><value>‹</value></data>
+  <data name="PreviousPageButton.AutomationProperties.Name" xml:space="preserve"><value>Previous page</value></data>
+  <data name="NextPageButton.Content" xml:space="preserve"><value>›</value></data>
+  <data name="NextPageButton.AutomationProperties.Name" xml:space="preserve"><value>Next page</value></data>
+  <data name="PageCounter.AutomationProperties.Name" xml:space="preserve"><value>Chapter page</value></data>
+  <data name="DeleteBookButton.Content" xml:space="preserve"><value>Remove</value></data>
+  <data name="DeleteBookButtonText.Text" xml:space="preserve"><value>Remove</value></data>
+  <data name="SettingsTitle.Text" xml:space="preserve"><value>Reading settings</value></data>
+  <data name="SettingsDescription.Text" xml:space="preserve"><value>These options are saved for your next books.</value></data>
+  <data name="LibrarySearch.AutomationProperties.Name" xml:space="preserve"><value>Search library</value></data>
+  <data name="LibrarySort.AutomationProperties.Name" xml:space="preserve"><value>Sort books</value></data>
+  <data name="ThemeLabel.Text" xml:space="preserve"><value>Color theme</value></data>
+  <data name="ThemeSystem.Content" xml:space="preserve"><value>System</value></data>
+  <data name="ThemeLight.Content" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeDark.Content" xml:space="preserve"><value>Dark</value></data>
+  <data name="ThemeSepia.Content" xml:space="preserve"><value>Sepia</value></data>
+  <data name="FontLabel.Text" xml:space="preserve"><value>Text font</value></data>
+  <data name="FontCode.Content" xml:space="preserve"><value>Consolas (monospace)</value></data>
+  <data name="FontSizeLabel.Text" xml:space="preserve"><value>Font size (CSS px)</value></data>
+  <data name="LineHeightLabel.Text" xml:space="preserve"><value>Line spacing (multiplier)</value></data>
+  <data name="MarginLabel.Text" xml:space="preserve"><value>Left and right padding (CSS px)</value></data>
+  <data name="WidthLabel.Text" xml:space="preserve"><value>Text width (CSS px)</value></data>
+  <data name="FontSizeValue.AutomationProperties.Name" xml:space="preserve"><value>Font size in CSS pixels</value></data>
+  <data name="LineHeightValue.AutomationProperties.Name" xml:space="preserve"><value>Line spacing multiplier</value></data>
+  <data name="MarginValue.AutomationProperties.Name" xml:space="preserve"><value>Left and right padding in CSS pixels</value></data>
+  <data name="WidthValue.AutomationProperties.Name" xml:space="preserve"><value>Text width in CSS pixels</value></data>
+  <data name="LayoutLabel.Text" xml:space="preserve"><value>Reading layout</value></data>
+  <data name="LayoutScroll.Content" xml:space="preserve"><value>Continuous chapter text</value></data>
+  <data name="LayoutPages.Content" xml:space="preserve"><value>Paginated</value></data>
+  <data name="JustifyTextSetting.Content" xml:space="preserve"><value>Justify text</value></data>
+  <data name="JustifyTextSetting.AutomationProperties.Name" xml:space="preserve"><value>Justify text</value></data>
+  <data name="TwoPageSpreadSetting.Content" xml:space="preserve"><value>Show two pages at once</value></data>
+  <data name="TwoPageSpreadSetting.AutomationProperties.Name" xml:space="preserve"><value>Show two pages at once</value></data>
+  <data name="PreviousChapter.AutomationProperties.Name" xml:space="preserve"><value>Previous chapter</value></data>
+  <data name="NextChapter.AutomationProperties.Name" xml:space="preserve"><value>Next chapter</value></data>
+  <data name="TocPicker.AutomationProperties.Name" xml:space="preserve"><value>Table of contents</value></data>
+  <data name="BookmarkPicker.AutomationProperties.Name" xml:space="preserve"><value>Bookmarks</value></data>
+  <data name="DeleteBookmarkButton.AutomationProperties.Name" xml:space="preserve"><value>Remove selected bookmark</value></data>
+  <data name="EmptyLibraryTitle.Text" xml:space="preserve"><value>No books yet</value></data>
+  <data name="EmptyLibraryDescription.Text" xml:space="preserve"><value>Add an EPUB or FB2 file, or drag one here.</value></data>
+  <data name="NoSearchResults.Text" xml:space="preserve"><value>No books found</value></data>
+  <data name="FontGeorgia.Content" xml:space="preserve"><value>Georgia</value></data>
+  <data name="FontArial.Content" xml:space="preserve"><value>Arial</value></data>
+  <data name="DeleteBookButton.AutomationProperties.Name" xml:space="preserve"><value>Remove book</value></data>
+  <data name="LanguageLabel.Text" xml:space="preserve"><value>Interface language</value></data>
+  <data name="LanguageRussian.Content" xml:space="preserve"><value>Russian</value></data>
+  <data name="LanguageEnglish.Content" xml:space="preserve"><value>English</value></data>
+</root>

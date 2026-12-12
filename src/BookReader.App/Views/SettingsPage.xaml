@@ -1,0 +1,98 @@
+<Page
+    x:Class="BookReader.App.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer HorizontalScrollMode="Disabled" HorizontalScrollBarVisibility="Disabled"
+                  VerticalScrollMode="Auto" VerticalScrollBarVisibility="Auto">
+        <Grid>
+            <StackPanel x:Name="SettingsRoot" Margin="24" Spacing="20" MaxWidth="760"
+                        HorizontalAlignment="Stretch">
+                <TextBlock x:Uid="SettingsTitle" Text="Настройки чтения" Style="{StaticResource TitleTextBlockStyle}" />
+                <TextBlock x:Uid="SettingsDescription" Text="Эти параметры сохраняются для следующих книг." Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                <StackPanel Spacing="16">
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="LanguageLabel" Text="Язык интерфейса" />
+                        <ComboBox x:Name="LanguagePicker" SelectionChanged="Language_Changed">
+                            <ComboBoxItem x:Uid="LanguageRussian" Content="Русский" Tag="ru-RU" />
+                            <ComboBoxItem x:Uid="LanguageEnglish" Content="English" Tag="en-US" />
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="ThemeLabel" Text="Цветовая тема" />
+                        <ComboBox x:Name="ThemePicker" SelectionChanged="Theme_Changed">
+                            <ComboBoxItem x:Uid="ThemeSystem" Content="Системная" Tag="system" />
+                            <ComboBoxItem x:Uid="ThemeLight" Content="Светлая" Tag="light" />
+                            <ComboBoxItem x:Uid="ThemeDark" Content="Тёмная" Tag="dark" />
+                            <ComboBoxItem x:Uid="ThemeSepia" Content="Сепия" Tag="sepia" />
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="FontLabel" Text="Шрифт текста" />
+                        <ComboBox x:Name="FontPicker" SelectionChanged="Font_Changed">
+                            <ComboBoxItem x:Uid="FontGeorgia" Content="Georgia" Tag="Georgia" />
+                            <ComboBoxItem x:Uid="FontArial" Content="Arial" Tag="Arial" />
+                            <ComboBoxItem x:Uid="FontCode" Content="Consolas (моноширинный)" Tag="Consolas" />
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="FontSizeLabel" Text="Размер шрифта" />
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="112" /></Grid.ColumnDefinitions>
+                            <Slider x:Name="FontSizeSlider"
+                                    StepFrequency="1" ValueChanged="FontSize_Changed" />
+                            <NumberBox x:Name="FontSizeValue" Grid.Column="1"
+                                       SmallChange="1" SpinButtonPlacementMode="Inline" ValueChanged="FontSizeValue_Changed"
+                                       x:Uid="FontSizeValue" />
+                        </Grid>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="LineHeightLabel" Text="Межстрочный интервал" />
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="112" /></Grid.ColumnDefinitions>
+                            <Slider x:Name="LineHeightSlider"
+                                    StepFrequency="0.05" ValueChanged="LineHeight_Changed" />
+                            <NumberBox x:Name="LineHeightValue" Grid.Column="1"
+                                       SmallChange="0.05" SpinButtonPlacementMode="Inline" ValueChanged="LineHeightValue_Changed"
+                                       x:Uid="LineHeightValue" />
+                        </Grid>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="MarginLabel" Text="Поля страницы" />
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="112" /></Grid.ColumnDefinitions>
+                            <Slider x:Name="MarginSlider"
+                                    StepFrequency="1" ValueChanged="Margin_Changed" />
+                            <NumberBox x:Name="MarginValue" Grid.Column="1"
+                                       SmallChange="1" SpinButtonPlacementMode="Inline" ValueChanged="MarginValue_Changed"
+                                       x:Uid="MarginValue" />
+                        </Grid>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="WidthLabel" Text="Ширина текста" />
+                        <Grid ColumnSpacing="12">
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="112" /></Grid.ColumnDefinitions>
+                            <Slider x:Name="WidthSlider"
+                                    StepFrequency="1" ValueChanged="Width_Changed" />
+                            <NumberBox x:Name="WidthValue" Grid.Column="1"
+                                       SmallChange="1" SpinButtonPlacementMode="Inline" ValueChanged="WidthValue_Changed"
+                                       x:Uid="WidthValue" />
+                        </Grid>
+                    </StackPanel>
+                    <StackPanel Spacing="6">
+                        <TextBlock x:Uid="LayoutLabel" Text="Режим чтения" />
+                        <ComboBox x:Name="LayoutPicker" SelectionChanged="Layout_Changed">
+                            <ComboBoxItem x:Uid="LayoutScroll" Content="Прокрутка" Tag="scroll" />
+                            <ComboBoxItem x:Uid="LayoutPages" Content="Страницы" Tag="pages" />
+                        </ComboBox>
+                    </StackPanel>
+                    <CheckBox x:Name="JustifyTextCheckBox" x:Uid="JustifyTextSetting"
+                              Checked="JustifyText_Changed" Unchecked="JustifyText_Changed" />
+                    <CheckBox x:Name="TwoPageSpreadCheckBox" x:Uid="TwoPageSpreadSetting"
+                              IsEnabled="False" Checked="TwoPageSpread_Changed" Unchecked="TwoPageSpread_Changed" />
+                </StackPanel>
+                <TextBlock MinHeight="20" Text="{x:Bind ViewModel.StatusMessage, Mode=OneWay}"
+                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

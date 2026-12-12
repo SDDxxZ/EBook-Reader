@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="30" y1="52" x2="226" y2="172">
+      <stop offset="0" stop-color="#7FD6FF"/>
+      <stop offset="0.55" stop-color="#9DB4FF"/>
+      <stop offset="1" stop-color="#C7A8FF"/>
+    </linearGradient>
+    <linearGradient id="mid" gradientUnits="userSpaceOnUse" x1="30" y1="52" x2="226" y2="188">
+      <stop offset="0" stop-color="#3FA0FF"/>
+      <stop offset="0.6" stop-color="#6B6CF5"/>
+      <stop offset="1" stop-color="#8F62F2"/>
+    </linearGradient>
+    <linearGradient id="bottom" gradientUnits="userSpaceOnUse" x1="24" y1="52" x2="232" y2="204">
+      <stop offset="0" stop-color="#2B63E8"/>
+      <stop offset="0.6" stop-color="#4A3FD0"/>
+      <stop offset="1" stop-color="#5A2DB8"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57F"/>
+      <stop offset="1" stop-color="#FF9F2E"/>
+    </linearGradient>
+    <filter id="layerShadow" x="-10%" y="-10%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#14095A" flood-opacity="0.35"/>
+    </filter>
+    <filter id="ribbonShadow" x="-30%" y="-10%" width="160%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#5A2A00" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- обложка -->
+  <path d="M56 52 H200 A32 32 0 0 1 232 84 V172 A32 32 0 0 1 200 204 H56 A32 32 0 0 1 24 172 V84 A32 32 0 0 1 56 52 Z" fill="url(#bottom)"/>
+
+  <!-- торцы страниц -->
+  <path d="M58 52 H114 A10 10 0 0 1 124 62 V178 A10 10 0 0 1 114 188 H58 A28 28 0 0 1 30 160 V80 A28 28 0 0 1 58 52 Z" fill="url(#mid)" filter="url(#layerShadow)"/>
+  <path d="M142 52 H198 A28 28 0 0 1 226 80 V160 A28 28 0 0 1 198 188 H142 A10 10 0 0 1 132 178 V62 A10 10 0 0 1 142 52 Z" fill="url(#mid)" filter="url(#layerShadow)"/>
+
+  <!-- страницы -->
+  <path d="M58 52 H114 A10 10 0 0 1 124 62 V162 A10 10 0 0 1 114 172 H58 A28 28 0 0 1 30 144 V80 A28 28 0 0 1 58 52 Z" fill="url(#top)" filter="url(#layerShadow)"/>
+  <path d="M142 52 H198 A28 28 0 0 1 226 80 V144 A28 28 0 0 1 198 172 H142 A10 10 0 0 1 132 162 V62 A10 10 0 0 1 142 52 Z" fill="url(#top)" filter="url(#layerShadow)"/>
+  <path d="M58 52 H114 A10 10 0 0 1 124 62 V108 A0 0 0 0 1 124 108 H30 A0 0 0 0 1 30 108 V80 A28 28 0 0 1 58 52 Z" fill="url(#gloss)"/>
+  <path d="M142 52 H198 A28 28 0 0 1 226 80 V108 A0 0 0 0 1 226 108 H132 A0 0 0 0 1 132 108 V62 A10 10 0 0 1 142 52 Z" fill="url(#gloss)"/>
+  <path d="M58.0 52.75 H114.0 A9.25 9.25 0 0 1 123.25 62.0 V162.0 A9.25 9.25 0 0 1 114.0 171.25 H58.0 A27.25 27.25 0 0 1 30.75 144.0 V80.0 A27.25 27.25 0 0 1 58.0 52.75 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <path d="M142.0 52.75 H198.0 A27.25 27.25 0 0 1 225.25 80.0 V144.0 A27.25 27.25 0 0 1 198.0 171.25 H142.0 A9.25 9.25 0 0 1 132.75 162.0 V62.0 A9.25 9.25 0 0 1 142.0 52.75 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- строки текста -->
+  <g id="lines" fill="#FFFFFF" fill-opacity="0.6">
+    <rect x="48" y="84" width="58" height="8" rx="4"/>
+    <rect x="48" y="102" width="58" height="8" rx="4"/>
+    <rect x="48" y="120" width="58" height="8" rx="4"/>
+    <rect x="48" y="138" width="36" height="8" rx="4"/>
+    <rect x="150" y="124" width="58" height="8" rx="4"/>
+    <rect x="150" y="142" width="58" height="8" rx="4"/>
+    <rect x="150" y="160" width="36" height="8" rx="4" fill-opacity="0"/>
+  </g>
+
+  <!-- закладка -->
+  <path d="M176 52 H202 V114 L189 102 L176 114 Z" fill="url(#ribbon)" stroke="url(#ribbon)" stroke-width="4" stroke-linejoin="round" filter="url(#ribbonShadow)"/>
+  <path d="M178 54 H200" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+</svg>

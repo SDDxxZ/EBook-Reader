@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>BookReader.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platform Condition="'$(Platform)' == 'AnyCPU'">x64</Platform>
+    <Platforms>x86;x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <PublishDir Condition="'$(RuntimeIdentifier)' != ''">$(MSBuildProjectDirectory)\bin\$(Platform)\$(Configuration)\$(TargetFramework)\$(RuntimeIdentifier)\publish-current\</PublishDir>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <DefaultLanguage>ru-RU</DefaultLanguage>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BookReader.Core\BookReader.Core.csproj" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3537.50" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\*.png" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\app.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="CopyWinUIArtifactsToPublishDirectory" AfterTargets="Publish">
+    <ItemGroup>
+      <WinUIArtifact Include="$(TargetDir)App.xbf" />
+      <WinUIArtifact Include="$(TargetDir)MainWindow.xbf" />
+      <WinUIArtifact Include="$(TargetDir)$(AssemblyName).pri" />
+      <ViewXamlArtifact Include="$(TargetDir)Views\LibraryPage.xbf" />
+      <ViewXamlArtifact Include="$(TargetDir)Views\ReaderPage.xbf" />
+      <ViewXamlArtifact Include="$(TargetDir)Views\SettingsPage.xbf" />
+    </ItemGroup>
+    <Error Condition="!Exists('$(TargetDir)App.xbf')" Text="Missing generated WinUI artifact: App.xbf" />
+    <Error Condition="!Exists('$(TargetDir)MainWindow.xbf')" Text="Missing generated WinUI artifact: MainWindow.xbf" />
+    <Error Condition="!Exists('$(TargetDir)$(AssemblyName).pri')" Text="Missing generated WinUI artifact: $(AssemblyName).pri" />
+    <Error Condition="!Exists('$(TargetDir)Views\LibraryPage.xbf')" Text="Missing generated WinUI artifact: Views\LibraryPage.xbf" />
+    <Error Condition="!Exists('$(TargetDir)Views\ReaderPage.xbf')" Text="Missing generated WinUI artifact: Views\ReaderPage.xbf" />
+    <Error Condition="!Exists('$(TargetDir)Views\SettingsPage.xbf')" Text="Missing generated WinUI artifact: Views\SettingsPage.xbf" />
+    <Copy SourceFiles="@(WinUIArtifact)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ViewXamlArtifact)" DestinationFolder="$(PublishDir)Views" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

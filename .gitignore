@@ -1,0 +1,26 @@
+# Build and IDE output
+**/bin/
+**/obj/
+.vs/
+.idea/
+
+# Local publish/artifact output and machine-specific shortcut
+/artifacts/
+/BookReader.lnk
+
+# Local book files and reader databases
+*.epub
+*.fb2
+*.db
+*.sqlite
+*.sqlite3
+
+# User-specific settings, logs, backups, and signing material
+*.user
+*.suo
+*.log
+*.tmp
+*.bak
+*.pfx
+*.p12
+*.cer

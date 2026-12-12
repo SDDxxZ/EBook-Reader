@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookReader.Core", "src\BookReader.Core\BookReader.Core.csproj", "{4C268FE1-3455-488D-A00B-EAE17E09EA41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookReader.App", "src\BookReader.App\BookReader.App.csproj", "{46558DA0-7E4B-4E7F-888B-48824722C91E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookReader.Core.Tests", "tests\BookReader.Core.Tests\BookReader.Core.Tests.csproj", "{7C01AF6A-20B5-4124-A9C1-A9A9F32014D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C268FE1-3455-488D-A00B-EAE17E09EA41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C268FE1-3455-488D-A00B-EAE17E09EA41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C268FE1-3455-488D-A00B-EAE17E09EA41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C268FE1-3455-488D-A00B-EAE17E09EA41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46558DA0-7E4B-4E7F-888B-48824722C91E}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{46558DA0-7E4B-4E7F-888B-48824722C91E}.Debug|Any CPU.Build.0 = Debug|x64
+		{46558DA0-7E4B-4E7F-888B-48824722C91E}.Release|Any CPU.ActiveCfg = Release|x64
+		{46558DA0-7E4B-4E7F-888B-48824722C91E}.Release|Any CPU.Build.0 = Release|x64
+		{7C01AF6A-20B5-4124-A9C1-A9A9F32014D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C01AF6A-20B5-4124-A9C1-A9A9F32014D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C01AF6A-20B5-4124-A9C1-A9A9F32014D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C01AF6A-20B5-4124-A9C1-A9A9F32014D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
